@@ -3,6 +3,7 @@
 #=================================
 
 # Import necessary library for run command on OS(operating system)
+import utils.session
 import os
 
 # Constants
